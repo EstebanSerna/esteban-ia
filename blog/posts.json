@@ -70,13 +70,6 @@
     "hasCoverImage": true
   },
   {
-    "slug": "costo-implementar-ia-pyme-colombia",
-    "title": "Costo de implementar IA en una pyme en Colombia 2026",
-    "excerpt": "Te explicamos en pesos colombianos cuánto cuesta realmente llevar inteligencia artificial a tu pyme, sin letra pequeña ni cifras infladas.",
-    "publishedAt": "2026-10-25T14:01:35.176Z",
-    "hasCoverImage": true
-  },
-  {
     "slug": "5-errores-automatizar-atencion-cliente-ia",
     "title": "5 errores al automatizar atención al cliente con IA",
     "excerpt": "Automatizar mal la atención al cliente puede costarte más clientes de los que ganas. Te contamos los 5 errores más comunes y cómo evitarlos.",
@@ -116,6 +109,13 @@
     "title": "Agente de IA vs chatbot: diferencias que debes conocer",
     "excerpt": "Un chatbot responde preguntas; un agente de IA resuelve tareas completas por ti. Te explicamos la diferencia y cuál le conviene a tu negocio.",
     "publishedAt": "2026-12-03T14:01:06.827Z",
+    "hasCoverImage": true
+  },
+  {
+    "slug": "costo-implementar-ia-pyme-colombia",
+    "title": "Costo de implementar IA en una pyme en Colombia: guía 2026",
+    "excerpt": "Te explicamos, con cifras reales del mercado colombiano, cuánto cuesta implementar inteligencia artificial en una pyme y qué define ese costo.",
+    "publishedAt": "2026-12-09T14:01:07.580Z",
     "hasCoverImage": true
   }
 ]
