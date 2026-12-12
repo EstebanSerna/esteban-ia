@@ -117,5 +117,12 @@
     "excerpt": "Te explicamos, con cifras reales del mercado colombiano, cuánto cuesta implementar inteligencia artificial en una pyme y qué define ese costo.",
     "publishedAt": "2026-12-09T14:01:07.580Z",
     "hasCoverImage": true
+  },
+  {
+    "slug": "agente-de-ia-para-opticas-automatizar-citas-catalogo",
+    "title": "Agente de IA para ópticas: automatiza citas y catálogo",
+    "excerpt": "Cómo un agente de IA para ópticas gestiona citas, catálogo y precios por WhatsApp las 24 horas, sin que tu equipo deje de atender en el mostrador.",
+    "publishedAt": "2026-12-12T14:43:28.743Z",
+    "hasCoverImage": true
   }
 ]
